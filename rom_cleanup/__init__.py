@@ -1,0 +1,2 @@
+"""ROM cleanup report generator."""
+

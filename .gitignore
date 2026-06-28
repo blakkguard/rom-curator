@@ -1,0 +1,39 @@
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Generated reports and quarantine output
+reports/
+_quarantine/
+
+# Temporary/staged ROM data
+test/
+roms/
+
+# ROM/archive files
+*.gb
+*.gbc
+*.gba
+*.nes
+*.fds
+*.sfc
+*.smc
+*.gen
+*.bin
+*.smd
+*.sms
+*.gg
+*.z64
+*.n64
+*.v64
+*.zip
+*.7z
+
+# OS/editor
+.DS_Store
+Thumbs.db
