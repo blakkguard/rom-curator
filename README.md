@@ -1,3 +1,5 @@
+This app was created with Codex under the direction of Blakkguard.
+
 # ROM Curator
 
 ROM Curator is a small Python command-line tool for safely cleaning up staged emulator ROM libraries.
